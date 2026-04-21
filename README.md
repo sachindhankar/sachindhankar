@@ -19,28 +19,20 @@ Known for:
 
 ## 🛠️ Technical Stack
 
-**Languages**
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat&logo=c)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+| **Programming Languages** | **OS / RTOS & Platforms** | **Automotive & Communication** |
+|---|---|---|
+| C, C++, Modern C++ (14/17) | QNX | Adaptive AUTOSAR |
+| Python | POSIX Threads | Classic AUTOSAR |
+| | Embedded Linux | SOME/IP |
+| | | UDS, CAN, DOIP |
 
-**OS / RTOS**
-![QNX](https://img.shields.io/badge/-QNX-1F1F1F?style=flat)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![POSIX](https://img.shields.io/badge/-POSIX-1F1F1F?style=flat)
-
-**Automotive & Communication**
-![AUTOSAR](https://img.shields.io/badge/-AUTOSAR-E34C26?style=flat)
-![SOME/IP](https://img.shields.io/badge/-SOME%2FIP-1F1F1F?style=flat)
-![CAN](https://img.shields.io/badge/-CAN-0066CC?style=flat)
-![UDS](https://img.shields.io/badge/-UDS-1F1F1F?style=flat)
-
-**Tools & Standards**
-![CANoe](https://img.shields.io/badge/-CANoe-1F1F1F?style=flat)
-![GDB](https://img.shields.io/badge/-GDB-FF6B6B?style=flat)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![ISO%2026262](https://img.shields.io/badge/-ISO%2026262-1F1F1F?style=flat)
-![ASPICE](https://img.shields.io/badge/-ASPICE-1F1F1F?style=flat)
+| **Communication & Middleware** | **Tools & Debuggers** | **Safety & Standards** |
+|---|---|---|
+| SOME/IP Service Design | CANoe | ISO 26262 |
+| IPC Frameworks (Message Queues, Shared Memory) | DaVinci Configurator | ASPICE |
+| CAN Stack Integration | Polyspace (MISRA) | Timing Analysis |
+| Data Logging | GDB, Renesas CS+ | Watchdogs, Memory Protection |
+| Multi-ECU Communication | Git/SVN, Jira | Unit Testing (GoogleTest) |
 
 ---
 
