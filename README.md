@@ -41,7 +41,7 @@
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" />
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" />
 <img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jenkins-icon.svg" alt="Jenkins" height="50" />
-<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/grafana_icon.svg" alt="Grafana" height="50" />
+<img style="margin: 10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" alt="Grafana" height="50" />
 </div>
 
 </td></tr></table>
@@ -51,16 +51,15 @@
 ## 💼 Technical Experience
 
 ### 🚗 ADAS & Adaptive AUTOSAR (QNX)
-**Solution Architect — KPIT Japan** *(Jun 2024 – Present | Tokyo, Japan)*
+**Solution Architect**
 - Architecting Adaptive AUTOSAR applications on QNX for next-gen ADAS controllers, defining execution models, IPC flows, and service interfaces
 - Designed deterministic SOME/IP communication for safety-critical inter-ECU data exchange
 - Improved QNX real-time performance by **18–25%** through scheduling and threading optimizations
 - Leading technical alignment with Japanese OEMs on requirements, integration, and issue resolution
 - Debugging complex multi-threaded issues including timing violations, deadlocks, and memory fragmentation
-- Tech: C/C++, QNX, Adaptive AUTOSAR, SOME/IP, POSIX threads, IPC
 
 ### 🖥️ Instrument Cluster ECU Development
-**Technical Lead, R&D — Magneti Marelli (Marelli India)** *(Feb 2019 – May 2024 | Gurgaon, India)*
+**Technical Lead, R&D**
 - Led development of production Instrument Cluster ECUs for **Porsche, Stellantis, Mahindra**
 - Designed modular C++ frameworks with ASIL-B safety mechanisms for core cluster functions
 - Reduced CAN signal processing latency by **30%** through optimized communication stack integration
@@ -69,14 +68,14 @@
 - Resolved critical field issues (race conditions, stack overflows, timing jitter) using advanced debugging tools
 
 ### 📡 Telematics & Diagnostics
-**Senior Engineer — Tata Elxsi** *(Dec 2016 – Feb 2019 | Pune, India)*
+**Senior Engineer**
 - Developed telematics and diagnostics applications on Embedded Linux and AUTOSAR
 - Built DCM test suite using gtest + virtual environments, improving defect detection **3×**
 - Reduced memory footprint by **22%** in CAN dataset and logging modules
 - Contributed to bootloader integration and low-level Linux interface development
 
 ### ⚙️ Embedded Firmware & Drivers
-**Embedded Software Engineer — S.O.Infotech** *(Aug 2015 – Jul 2016 | India)*
+**Embedded Software Engineer**
 - Developed embedded C applications and low-level drivers (UART, SPI, I2C) for ARM platforms
 - Implemented Linux device interfaces and debugging utilities to improve system reliability
 
