@@ -1,104 +1,119 @@
-# Sachin Kumar
+<!--
+**sachinkumar/sachinkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
 
-🔭 **Solution Architect** @ [KPIT Japan](https://www.kpit.com/) | Embedded Systems & Automotive ECU Specialist  
-📍 Tokyo, Japan | 10+ years building high-reliability automotive software
+# Hi there, I'm Sachin 👋
 
----
+- 🚗 Currently architecting **Adaptive AUTOSAR** applications on QNX for next-gen ADAS controllers at **KPIT Japan**
+- 💼 Building safety-critical automotive ECU software across ADAS, Instrument Cluster, and Telematics platforms
+- 🏆 10+ years delivering OEM-grade embedded software for **Porsche, Stellantis, Mahindra, and Google (Wear OS)**
+- 📱 Participated in commercial products: **ADAS Adaptive AUTOSAR Platform**, **Porsche Instrument Cluster**, **Telematics Control Unit**
+- 🌱 Expertise: Adaptive/Classic AUTOSAR, QNX RTOS, SOME/IP, CAN, ISO 26262, real-time systems, Linux Kernel
+- 💬 Tech Stack: C, C++, Modern C++ (14/17), Python, QNX, POSIX, CANoe, DaVinci, GDB
 
-## 👋 About Me
+<br/>
 
-Embedded Software Engineer with **10+ years** architecting and delivering production-grade automotive ECUs across ADAS, Instrument Cluster, and Telematics platforms. Currently architecting next-generation Adaptive AUTOSAR applications on QNX for ADAS controllers with Japanese OEMs.
+## My Skill Set
+<table><tr><td valign="top" width="33%">
 
-Known for:
-- 🎯 Deep system-level thinking in real-time embedded systems
-- 🔧 Solving complex multi-threaded issues (timing violations, deadlocks, memory fragmentation)
-- 👥 Leading cross-site engineering teams to OEM-grade delivery at scale
-- 📈 Performance optimization: **18-25% QNX throughput gains**, **30% latency reduction** in CAN processing
+### Languages
+<div align="center">
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="50" />
+</div>
 
----
+</td><td valign="top" width="33%">
 
-## 🛠️ Technical Stack
+### Embedded & OS
+<div align="center">
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" />
+</div>
 
-| **Programming Languages** | **OS / RTOS & Platforms** | **Automotive & Communication** |
-|---|---|---|
-| C, C++, Modern C++ (14/17) | QNX | Adaptive AUTOSAR |
-| Python | POSIX Threads | Classic AUTOSAR |
-| | Embedded Linux | SOME/IP |
-| | | UDS, CAN, DOIP |
+</td><td valign="top" width="33%">
 
-| **Communication & Middleware** | **Tools & Debuggers** | **Safety & Standards** |
-|---|---|---|
-| SOME/IP Service Design | CANoe | ISO 26262 |
-| IPC Frameworks (Message Queues, Shared Memory) | DaVinci Configurator | ASPICE |
-| CAN Stack Integration | Polyspace (MISRA) | Timing Analysis |
-| Data Logging | GDB, Renesas CS+ | Watchdogs, Memory Protection |
-| Multi-ECU Communication | Git/SVN, Jira | Unit Testing (GoogleTest) |
+### DevOps & Tools
+<div align="center">
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/jenkins-icon.svg" alt="Jenkins" height="50" />
+<img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/grafana_icon.svg" alt="Grafana" height="50" />
+</div>
 
----
+</td></tr></table>
 
-## 💼 Professional Experience
+<br/>
 
-### **Solution Architect** @ KPIT Japan _(Jun 2024 – Present)_
-- Architecting Adaptive AUTOSAR applications on QNX for next-gen ADAS controllers
+## 💼 Technical Experience
+
+### 🚗 ADAS & Adaptive AUTOSAR (QNX)
+**Solution Architect — KPIT Japan** *(Jun 2024 – Present | Tokyo, Japan)*
+- Architecting Adaptive AUTOSAR applications on QNX for next-gen ADAS controllers, defining execution models, IPC flows, and service interfaces
 - Designed deterministic SOME/IP communication for safety-critical inter-ECU data exchange
-- **Improved QNX real-time performance by 18–25%** through scheduling & threading optimizations
-- Leading technical alignment with Japanese OEMs on requirements & issue resolution
-- Debugging complex multi-threaded issues: timing violations, deadlocks, memory fragmentation
+- Improved QNX real-time performance by **18–25%** through scheduling and threading optimizations
+- Leading technical alignment with Japanese OEMs on requirements, integration, and issue resolution
+- Debugging complex multi-threaded issues including timing violations, deadlocks, and memory fragmentation
+- Tech: C/C++, QNX, Adaptive AUTOSAR, SOME/IP, POSIX threads, IPC
 
-### **Technical Lead, R&D** @ Magneti Marelli (Marelli India) _(Feb 2019 – May 2024)_
+### 🖥️ Instrument Cluster ECU Development
+**Technical Lead, R&D — Magneti Marelli (Marelli India)** *(Feb 2019 – May 2024 | Gurgaon, India)*
 - Led development of production Instrument Cluster ECUs for **Porsche, Stellantis, Mahindra**
-- Designed modular C++ frameworks with ASIL-B safety mechanisms
-- **Reduced CAN signal processing latency by 30%** via optimized communication stack
-- **Increased unit test coverage from 45% → 85%**, cutting field defects by ~40%
-- Coordinated HMI/platform/diagnostics teams; resolved critical field issues using advanced debugging
+- Designed modular C++ frameworks with ASIL-B safety mechanisms for core cluster functions
+- Reduced CAN signal processing latency by **30%** through optimized communication stack integration
+- Increased unit test coverage from **45% → 85%**, cutting field defects by ~40%
+- Coordinated HMI/platform/diagnostics teams and led OEM technical reviews
+- Resolved critical field issues (race conditions, stack overflows, timing jitter) using advanced debugging tools
 
-### **Senior Engineer** @ Tata Elxsi _(Dec 2016 – Feb 2019)_
-- Developed telematics & diagnostics applications on Embedded Linux and AUTOSAR
-- Built DCM test suite (gtest + virtual environments), **improved defect detection 3×**
-- **Reduced memory footprint by 22%** in CAN dataset and logging modules
+### 📡 Telematics & Diagnostics
+**Senior Engineer — Tata Elxsi** *(Dec 2016 – Feb 2019 | Pune, India)*
+- Developed telematics and diagnostics applications on Embedded Linux and AUTOSAR
+- Built DCM test suite using gtest + virtual environments, improving defect detection **3×**
+- Reduced memory footprint by **22%** in CAN dataset and logging modules
+- Contributed to bootloader integration and low-level Linux interface development
 
-### **Embedded Software Engineer** @ S.O. Infotech _(Aug 2015 – Jul 2016)_
-- Developed embedded C applications & low-level drivers (UART, SPI, I2C) for ARM platforms
-- Implemented Linux device interfaces and debugging utilities
+### ⚙️ Embedded Firmware & Drivers
+**Embedded Software Engineer — S.O.Infotech** *(Aug 2015 – Jul 2016 | India)*
+- Developed embedded C applications and low-level drivers (UART, SPI, I2C) for ARM platforms
+- Implemented Linux device interfaces and debugging utilities to improve system reliability
 
----
+<br/>
 
-## 🚗 Key Projects
+## 🎯 Key Projects
 
-### **ADAS Adaptive AUTOSAR Platform (QNX)**
-Real-time ADAS applications using Adaptive AUTOSAR Execution Management and SOME/IP communication. Architected service interfaces & optimized IPC paths for deterministic behavior under high CPU load.
+### ADAS Adaptive AUTOSAR Platform (QNX)
+- Architected real-time ADAS applications using Adaptive AUTOSAR Execution Management and SOME/IP communication
+- Designed service interfaces and optimized IPC paths for deterministic behavior under high CPU load
 
-### **Porsche Instrument Cluster**
-Production-grade C++ modules (odometer, warnings, display logic) with strict timing & safety constraints. **Achieved OEM acceptance with zero critical defects** during validation.
+### Porsche Instrument Cluster
+- Delivered production-grade C++ modules (odometer, warnings, display logic) with strict timing and safety constraints
+- Achieved OEM acceptance with **zero critical defects** during validation
 
-### **Stellantis & Mahindra Clusters**
-Implemented fuel economy, DTE, and vehicle statistics modules with optimized CAN signal processing. Integrated AUTOSAR stack; improved boot-time performance by ~12%.
+### Stellantis & Mahindra Clusters
+- Implemented fuel economy, DTE, and vehicle statistics modules with optimized CAN signal processing
+- Integrated AUTOSAR communication stack and improved boot-time performance by ~12%
 
-### **Telematics Control Unit (TCU)**
-Built CAN data handling, logging, and cellular communication modules. Implemented diagnostic & power management features aligned with OEM requirements.
+### Telematics Control Unit (TCU)
+- Built CAN data handling, logging, and cellular communication modules
+- Implemented diagnostic and power management features aligned with OEM requirements
 
----
+<br/>
 
-## 🎓 Education
+## Connect with me
+<div align="center">
+<a href="mailto:sachindhankar53@gmail.com" target="_blank">
+<img src=https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white alt=email style="margin-bottom: 5px;" />
+</a>
+<a href="https://linkedin.com/in/sachinkumar" target="_blank">
+<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
+</a>
+</div>
 
-- **M.Tech** in VLSI Design & Technology — YMCA University, India _(2015)_
-- **B.Tech** in Electronics & Communication Engineering — UPTU, India _(2012)_
+<br/>
 
----
-
-## 📊 GitHub Stats
-
-![Sachin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sachindhankar&show_icons=true&theme=dark)
-
----
-
-## 🤝 Let's Connect
-
-📧 **Email** — [sachindhankar53@gmail.com](mailto:sachindhankar53@gmail.com)  
-🔗 **LinkedIn** — [linkedin.com/in/sachindhankar](https://linkedin.com/in/sachindhankar)  
-📱 **Phone** — +81 80-6312-8074  
-🌍 **Location** — Tokyo, Japan
-
----
-
-*"Building tomorrow's automotive systems, one line of deterministic code at a time."* ⚙️
+<div align="center">
+💡 <i>Open to collaboration on automotive embedded systems, AUTOSAR platforms, and safety-critical software engineering</i>
+</div>
