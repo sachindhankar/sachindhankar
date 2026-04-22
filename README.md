@@ -4,7 +4,7 @@
 
 # Hi there, I'm Sachin 👋
 
-- 🚗 Currently architecting **Adaptive AUTOSAR** applications on QNX for next-gen ADAS controllers at **KPIT Japan**
+- 🚗 Currently architecting **Adaptive AUTOSAR** applications on QNX for next-gen ADAS controllers.
 - 💼 Building safety-critical automotive ECU software across ADAS, Instrument Cluster, and Telematics platforms
 - 🏆 10+ years delivering OEM-grade embedded software for **Porsche, Stellantis, Mahindra, and Google (Wear OS)**
 - 📱 Participated in commercial products: **ADAS Adaptive AUTOSAR Platform**, **Porsche Instrument Cluster**, **Telematics Control Unit**
